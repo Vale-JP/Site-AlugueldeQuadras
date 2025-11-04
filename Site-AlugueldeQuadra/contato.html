@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Entre em contato com a VôleiPro - dúvidas, sugestões e informações sobre nossas quadras">
+    <title>Contato - VôleiPro</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-white font-body">
+    <custom-navbar></custom-navbar>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative py-32 bg-[url('http://static.photos/sport/1200x630/6')] bg-cover bg-center">
+            <div class="absolute inset-0 bg-black/50"></div>
+            <div class="relative z-10 container mx-auto px-4 text-center">
+                <h1 class="text-5xl md:text-7xl font-heading text-volley-yellow mb-6">
+                    FALE CONOSCO
+                </h1>
+                <p class="text-white text-xl md:text-2xl max-w-2xl mx-auto">
+                    Tire suas dúvidas, faça sugestões ou agende sua visita
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact Content -->
+        <section class="py-20">
+            <div class="container mx-auto px-4">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+                    <!-- Contact Form -->
+                    <div class="bg-white shadow-xl rounded-lg p-6 md:p-10">
+                        <h2 class="text-3xl font-heading text-volley-black mb-8">Envie sua mensagem</h2>
+                        
+                        <form class="space-y-6">
+                            <div>
+                                <label for="contact-name" class="block text-gray-700 mb-2">Nome</label>
+                                <input type="text" id="contact-name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-volley-yellow focus:border-volley-yellow outline-none transition">
+                            </div>
+                            
+                            <div>
+                                <label for="contact-email" class="block text-gray-700 mb-2">E-mail</label>
+                                <input type="email" id="contact-email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-volley-yellow focus:border-volley-yellow outline-none transition">
+                            </div>
+                            
+                            <div>
+                                <label for="contact-subject" class="block text-gray-700 mb-2">Assunto</label>
+                                <select id="contact-subject" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-volley-yellow focus:border-volley-yellow outline-none transition">
+                                    <option value="" disabled selected>Selecione o assunto</option>
+                                    <option value="reserva">Dúvida sobre reservas</option>
+                                    <option value="quadras">Informações sobre quadras</option>
+                                    <option value="feedback">Feedback/Sugestão</option>
+                                    <option value="outro">Outro assunto</option>
+                                </select>
+                            </div>
+                            
+                            <div>
+                                <label for="contact-message" class="block text-gray-700 mb-2">Mensagem</label>
+                                <textarea id="contact-message" rows="5" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-volley-yellow focus:border-volley-yellow outline-none transition"></textarea>
+                            </div>
+                            
+                            <button type="submit" class="w-full bg-volley-yellow text-volley-black font-bold py-3 px-6 rounded-lg text-lg hover:bg-yellow-300 transition duration-300 transform hover:scale-[1.02]">
+                                Enviar Mensagem
+                            </button>
+                        </form>
+                    </div>
+                    
+                    <!-- Contact Info -->
+                    <div class="space-y-8">
+                        <div>
+                            <h3 class="text-2xl font-heading text-volley-black mb-4">Informações de Contato</h3>
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <i data-feather="map-pin" class="text-volley-yellow mr-4 mt-1"></i>
+                                    <div>
+                                        <h4 class="font-bold">Endereço</h4>
+                                        <p>Av. das Praias, 1234 - Praia Grande/SP</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <i data-feather="phone" class="text-volley-yellow mr-4 mt-1"></i>
+                                    <div>
+                                        <h4 class="font-bold">Telefone</h4>
+                                        <p>(13) 3456-7890</p>
+                                        <p class="text-sm text-gray-600">Segunda a Domingo, 8h às 22h</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <i data-feather="mail" class="text-volley-yellow mr-4 mt-1"></i>
+                                    <div>
+                                        <h4 class="font-bold">E-mail</h4>
+                                        <p>contato@voleipro.com.br</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h3 class="text-2xl font-heading text-volley-black mb-4">Redes Sociais</h3>
+                            <div class="flex gap-4">
+                                <a href="#" class="bg-volley-black text-white p-3 rounded-full hover:bg-gray-800 transition">
+                                    <i data-feather="instagram"></i>
+                                </a>
+                                <a href="#" class="bg-volley-black text-white p-3 rounded-full hover:bg-gray-800 transition">
+                                    <i data-feather="facebook"></i>
+                                </a>
+                                <a href="#" class="bg-volley-black text-white p-3 rounded-full hover:bg-gray-800 transition">
+                                    <i data-feather="twitter"></i>
+                                </a>
+                                <a href="#" class="bg-volley-black text-white p-3 rounded-full hover:bg-gray-800 transition">
+                                    <i data-feather="youtube"></i>
+                                </a>
+                                <a href="#" class="bg-volley-black text-white p-3 rounded-full hover:bg-gray-800 transition">
+                                    <i data-feather="message-circle"></i>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h3 class="text-2xl font-heading text-volley-black mb-4">Horário de Funcionamento</h3>
+                            <div class="space-y-2">
+                                <div class="flex justify-between">
+                                    <span>Segunda a Sexta</span>
+                                    <span class="font-bold">8h às 22h</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>Sábado</span>
+                                    <span class="font-bold">8h às 20h</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>Domingo</span>
+                                    <span class="font-bold">9h às 18h</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map Section -->
+        <section class="py-20 bg-volley-black">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl font-heading text-center text-volley-yellow mb-16">ONDE ESTAMOS</h2>
+                <div class="h-96 bg-gray-200 rounded-lg overflow-hidden">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3646.069062453666!2d-46.41288892475531!3d-23.97304067853947!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce1c6450b3a3a9%3A0x9e1f4a9a6f7d4a6e!2sPraia%20Grande%2C%20SP!5e0!3m2!1spt-BR!2sbr!4v1620000000000!5m2!1spt-BR!2sbr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>

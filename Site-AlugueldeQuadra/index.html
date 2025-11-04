@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VôleiPro - Aluguel de quadras de vôlei premium com estrutura moderna e iluminação noturna.">
+    <title>VôleiPro - Quadras de Vôlei Premium</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'volley-yellow': '#FFD700',
+                        'volley-black': '#000000',
+                        'volley-sand': '#F4E3B1',
+                    },
+                    fontFamily: {
+                        'heading': ['Bebas Neue', 'sans-serif'],
+                        'body': ['Poppins', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white font-body">
+    <custom-navbar></custom-navbar>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative h-screen bg-[url('http://static.photos/sport/1200x630/5')] bg-cover bg-center">
+            <div class="absolute inset-0 bg-black/50"></div>
+            <div class="relative z-10 h-full flex flex-col justify-center items-center text-center px-4">
+                <h1 class="text-5xl md:text-7xl font-heading text-volley-yellow mb-6 animate-fadeIn">
+                    RESERVE SUA QUADRA E VIVA O JOGO!
+                </h1>
+                <p class="text-white text-xl md:text-2xl mb-8 max-w-2xl">
+                    Descubra as melhores quadras de vôlei com iluminação premium e estrutura profissional
+                </p>
+                <a href="/reservas.html" class="bg-volley-yellow text-volley-black font-bold py-3 px-8 rounded-full text-lg hover:bg-yellow-300 transition duration-300 transform hover:scale-105 shadow-lg">
+                    Agendar Agora
+                </a>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="py-20 bg-volley-sand">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl font-heading text-center text-volley-black mb-16">POR QUE ESCOLHER A VÔLEIPRO?</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="bg-white p-6 rounded-lg shadow-md text-center hover:shadow-xl transition duration-300">
+                        <div class="flex justify-center mb-4">
+                            <i data-feather="sun" class="text-volley-yellow w-12 h-12"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Iluminação Noturna</h3>
+                        <p>Quadras com iluminação profissional para jogos noturnos</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md text-center hover:shadow-xl transition duration-300">
+                        <div class="flex justify-center mb-4">
+                            <i data-feather="map-pin" class="text-volley-yellow w-12 h-12"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Localização Premium</h3>
+                        <p>Facilidade de acesso e estacionamento amplo</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md text-center hover:shadow-xl transition duration-300">
+                        <div class="flex justify-center mb-4">
+                            <i data-feather="calendar" class="text-volley-yellow w-12 h-12"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Reserva Online</h3>
+                        <p>Agendamento rápido e fácil pelo nosso site</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md text-center hover:shadow-xl transition duration-300">
+                        <div class="flex justify-center mb-4">
+                            <i data-feather="award" class="text-volley-yellow w-12 h-12"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Estrutura Profissional</h3>
+                        <p>Quadras regulamentadas e bem conservadas</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="py-20 bg-volley-black text-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl font-heading text-center text-volley-yellow mb-16">O QUE NOSSOS CLIENTES DIZEM</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-gray-800 p-6 rounded-lg">
+                        <div class="flex mb-4">
+                            <i data-feather="star" class="text-volley-yellow w-5 h-5"></i>
+                            <i data-feather="star" class="text-volley-yellow w-5 h-5"></i>
+                            <i data-feather="star" class="text-volley-yellow w-5 h-5"></i>
+                            <i data-feather="star" class="text-volley-yellow w-5 h-5"></i>
+                            <i data-feather="star" class="text-volley-yellow w-5 h-5"></i>
+                        </div>
+                        <p class="mb-4">"Melhor quadra que já joguei! A iluminação noturna é perfeita e o atendimento impecável."</p>
+                        <div class="flex items-center">
+                            <img src="http://static.photos/people/200x200/1" alt="Cliente" class="w-12 h-12 rounded-full mr-4">
+                            <div>
+                                <h4 class="font-bold">Carlos Silva</h4>
+                                <p class="text-gray-400 text-sm">Jogador Amador</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-gray-800 p-6 rounded-lg">
+                        <div class="flex mb-4">
+                            <i data-feather="star" class="text-volley-yellow w-5 h-5"></i>
+                            <i data-feather="star" class="text-volley-yellow w-5 h-5"></i>
+                            <i data-feather="star" class="text-volley-yellow w-5 h-5"></i>
+                            <i data-feather="star" class="text-volley-yellow w-5 h-5"></i>
+                            <i data-feather="star" class="text-volley-yellow w-5 h-5"></i>
+                        </div>
+                        <p class="mb-4">"Adoro trazer meu time para treinar aqui. A quadra de areia é perfeita e bem cuidada."</p>
+                        <div class="flex items-center">
+                            <img src="http://static.photos/people/200x200/2" alt="Cliente" class="w-12 h-12 rounded-full mr-4">
+                            <div>
+                                <h4 class="font-bold">Ana Oliveira</h4>
+                                <p class="text-gray-400 text-sm">Treinadora</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-gray-800 p-6 rounded-lg">
+                        <div class="flex mb-4">
+                            <i data-feather="star" class="text-volley-yellow w-5 h-5"></i>
+                            <i data-feather="star" class="text-volley-yellow w-5 h-5"></i>
+                            <i data-feather="star" class="text-volley-yellow w-5 h-5"></i>
+                            <i data-feather="star" class="text-volley-yellow w-5 h-5"></i>
+                            <i data-feather="star" class="text-volley-yellow w-5 h-5"></i>
+                        </div>
+                        <p class="mb-4">"Localização ótima e preço justo. Sempre que quero jogar com os amigos, reservo aqui."</p>
+                        <div class="flex items-center">
+                            <img src="http://static.photos/people/200x200/3" alt="Cliente" class="w-12 h-12 rounded-full mr-4">
+                            <div>
+                                <h4 class="font-bold">Roberto Santos</h4>
+                                <p class="text-gray-400 text-sm">Jogador Casual</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="py-20 bg-gradient-to-r from-volley-yellow to-yellow-400">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-4xl font-heading text-volley-black mb-6">PRONTO PARA JOGAR?</h2>
+                <p class="text-xl text-black mb-8 max-w-2xl mx-auto">Reserve sua quadra agora e garanta seu horário preferido</p>
+                <a href="/reservas.html" class="inline-block bg-volley-black text-volley-yellow font-bold py-3 px-8 rounded-full text-lg hover:bg-black transition duration-300 transform hover:scale-105">
+                    Reservar Quadra
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
